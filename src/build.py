@@ -366,7 +366,7 @@ tr:hover td{{background:rgba(255,255,255,.017)}}
           <p style="margin-top:14px"><strong style="color:#e6e9f0">指标口径</strong>　封板率 = 未炸板数 / (涨停+炸板)；炸板率 = 炸板数 / (涨停+炸板)。</p>
           <p style="margin-top:14px"><strong style="color:#e6e9f0">免责声明</strong>　本页所有数据与统计仅为技术演示与研究用途，<strong style="color:#e9a">不构成任何投资建议</strong>。据此操作风险自负。</p>
           <p style="margin-top:22px;padding-top:18px;border-top:1px solid var(--bd);font-size:12.5px;color:var(--dim)">
-            由 <a href="https://radar.example.local" style="color:var(--blue);text-decoration:none">Laian Studio</a> 构建 · 数据管道：Python 采集 → 静态生成 → Cloudflare 部署
+            由 <a href="https://fukuan.online" style="color:var(--blue);text-decoration:none">Laian Studio</a> 构建 · 数据管道：Python 采集 → 静态生成 → Cloudflare 部署
           </p>
         </div>
       </div>
